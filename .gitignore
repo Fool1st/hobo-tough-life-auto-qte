@@ -1,0 +1,14 @@
+# Build output
+**/bin/
+**/obj/
+artifacts/
+*.zip
+
+# IDE / user-specific files
+.vs/
+*.user
+*.suo
+
+# Local game/BepInEx references and analysis output
+BepInEx/
+interop/
